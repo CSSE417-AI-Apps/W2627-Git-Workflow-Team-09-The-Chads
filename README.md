@@ -30,4 +30,5 @@ Alternate audio-only pick: Flirting with Models (evmyclipz, 128 episodes, ~7.5 h
 
 ## Claude's review drafts
 
-TODO: 2-3 sentences on what Claude's review drafts caught, and what they missed or got wrong.
+Rohan's claude caught discrepancies in folder name
+Rhys caught discrepancy in number of episodes covered
